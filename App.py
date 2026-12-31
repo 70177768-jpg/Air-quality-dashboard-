@@ -25,11 +25,11 @@ df= pd.read_csv("Air quality.csv")# --------------------------------
 st.sidebar.header("Dashboard Filters")
 filtered_df = df.copy()
 
-    if "DateTime" in df.columns:
-        dates = df["DateTime"].dropna()
+if "DateTime" in df.columns:
+dates = df["DateTime"].dropna()
 
-        if not dates.empty:
-            date_range = st.sidebar.date_input(
+if not dates.empty:
+        date_range = st.sidebar.date_input(
                 "Select Date Range",
                 value=(dates.min().date(), dates.max().date())
             )
