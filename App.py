@@ -19,12 +19,7 @@ st.write("Interactive analysis of air pollution and environmental data.")
 # --------------------------------
 # LOAD DATA
 # --------------------------------
-@st.cache_data
-def load_data():
-    df = pd.read_csv("airqualityfilter.csv")
-    return df
-
-df = load_data()
+df= pd.read_csv("Air quality.csv")
 
     # --------------------------------
     # SIDEBAR FILTERS
