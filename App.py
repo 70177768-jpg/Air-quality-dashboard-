@@ -19,13 +19,10 @@ st.write("Interactive analysis of air pollution and environmental data.")
 # --------------------------------
 # LOAD DATA
 # --------------------------------
-df= pd.read_csv("Air quality.csv")
-
-    # --------------------------------
+df= pd.read_csv("Air quality.csv")# --------------------------------
     # SIDEBAR FILTERS
-    # --------------------------------
-    st.sidebar.header("Dashboard Filters")
-
+    # --------------------------------  
+st.sidebar.header("Dashboard Filters")
     filtered_df = df.copy()
 
     if "DateTime" in df.columns:
