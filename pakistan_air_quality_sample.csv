@@ -1,0 +1,156 @@
+date,city,PM2.5_ug_m3,PM10_ug_m3,CO_mg_m3,NO2_ug_m3,SO2_ug_m3,AQI_demo_estimate,AQI_category_demo,data_type
+2026-12-01,Lahore,110.2,199.5,1.89,50.4,23.1,160,Unhealthy,synthetic_sample
+2026-12-01,Karachi,63.1,136.1,1.2,34.8,16.3,91,Moderate,synthetic_sample
+2026-12-01,Islamabad,41.3,89.0,0.76,22.8,9.8,60,Moderate,synthetic_sample
+2026-12-01,Peshawar,93.8,170.6,1.6,43.7,20.3,136,Unhealthy for Sensitive Groups,synthetic_sample
+2026-12-01,Quetta,41.1,87.6,0.8,22.4,9.8,60,Moderate,synthetic_sample
+2026-12-02,Lahore,118.8,215.0,2.04,54.3,24.9,172,Unhealthy,synthetic_sample
+2026-12-02,Karachi,63.5,136.9,1.2,35.0,16.4,92,Moderate,synthetic_sample
+2026-12-02,Islamabad,39.4,85.0,0.73,21.8,9.3,57,Moderate,synthetic_sample
+2026-12-02,Peshawar,86.3,157.0,1.47,40.2,18.6,125,Unhealthy for Sensitive Groups,synthetic_sample
+2026-12-02,Quetta,39.0,83.1,0.76,21.2,9.3,57,Moderate,synthetic_sample
+2026-12-03,Lahore,122.7,222.1,2.1,56.1,25.7,178,Unhealthy,synthetic_sample
+2026-12-03,Karachi,60.6,130.6,1.15,33.4,15.7,88,Moderate,synthetic_sample
+2026-12-03,Islamabad,36.6,78.9,0.67,20.2,8.7,53,Moderate,synthetic_sample
+2026-12-03,Peshawar,81.3,147.8,1.39,37.9,17.5,118,Unhealthy for Sensitive Groups,synthetic_sample
+2026-12-03,Quetta,39.8,84.8,0.78,21.6,9.5,58,Moderate,synthetic_sample
+2026-12-04,Lahore,119.9,217.0,2.06,54.8,25.1,174,Unhealthy,synthetic_sample
+2026-12-04,Karachi,55.5,119.6,1.05,30.6,14.3,80,Moderate,synthetic_sample
+2026-12-04,Islamabad,34.4,74.2,0.63,19.0,8.1,50,Good,synthetic_sample
+2026-12-04,Peshawar,80.9,147.1,1.38,37.7,17.5,117,Unhealthy for Sensitive Groups,synthetic_sample
+2026-12-04,Quetta,42.9,91.4,0.84,23.3,10.3,62,Moderate,synthetic_sample
+2026-12-05,Lahore,111.3,201.4,1.91,50.9,23.3,161,Unhealthy,synthetic_sample
+2026-12-05,Karachi,50.5,108.8,0.96,27.9,13.1,73,Moderate,synthetic_sample
+2026-12-05,Islamabad,34.0,73.4,0.63,18.8,8.1,49,Good,synthetic_sample
+2026-12-05,Peshawar,85.2,154.9,1.45,39.7,18.4,124,Unhealthy for Sensitive Groups,synthetic_sample
+2026-12-05,Quetta,46.7,99.5,0.91,25.4,11.2,68,Moderate,synthetic_sample
+2026-12-06,Lahore,100.3,181.5,1.72,45.9,21.0,145,Unhealthy for Sensitive Groups,synthetic_sample
+2026-12-06,Karachi,48.0,103.4,0.91,26.5,12.4,70,Moderate,synthetic_sample
+2026-12-06,Islamabad,35.9,77.5,0.66,19.9,8.5,52,Moderate,synthetic_sample
+2026-12-06,Peshawar,91.8,166.9,1.56,42.8,19.8,133,Unhealthy for Sensitive Groups,synthetic_sample
+2026-12-06,Quetta,49.3,105.1,0.97,26.8,11.8,71,Moderate,synthetic_sample
+2026-12-07,Lahore,91.6,165.8,1.57,41.9,19.2,133,Unhealthy for Sensitive Groups,synthetic_sample
+2026-12-07,Karachi,49.2,105.9,0.93,27.1,12.7,71,Moderate,synthetic_sample
+2026-12-07,Islamabad,39.3,84.9,0.72,21.7,9.3,57,Moderate,synthetic_sample
+2026-12-07,Peshawar,97.1,176.5,1.65,45.2,21.0,141,Unhealthy for Sensitive Groups,synthetic_sample
+2026-12-07,Quetta,49.5,105.5,0.97,26.9,11.8,72,Moderate,synthetic_sample
+2026-12-08,Lahore,88.6,160.4,1.52,40.5,18.6,128,Unhealthy for Sensitive Groups,synthetic_sample
+2026-12-08,Karachi,53.7,115.7,1.02,29.6,13.9,78,Moderate,synthetic_sample
+2026-12-08,Islamabad,42.7,92.2,0.79,23.6,10.1,62,Moderate,synthetic_sample
+2026-12-08,Peshawar,98.1,178.3,1.67,45.7,21.2,142,Unhealthy for Sensitive Groups,synthetic_sample
+2026-12-08,Quetta,47.3,100.8,0.93,25.7,11.3,69,Moderate,synthetic_sample
+2026-12-09,Lahore,92.2,166.9,1.58,42.2,19.3,134,Unhealthy for Sensitive Groups,synthetic_sample
+2026-12-09,Karachi,59.7,128.6,1.13,32.9,15.4,87,Moderate,synthetic_sample
+2026-12-09,Islamabad,44.6,96.3,0.82,24.7,10.6,65,Moderate,synthetic_sample
+2026-12-09,Peshawar,93.8,170.6,1.6,43.7,20.3,136,Unhealthy for Sensitive Groups,synthetic_sample
+2026-12-09,Quetta,43.8,93.4,0.86,23.8,10.5,64,Moderate,synthetic_sample
+2026-12-10,Lahore,100.3,181.5,1.72,45.9,21.0,145,Unhealthy for Sensitive Groups,synthetic_sample
+2026-12-10,Karachi,64.6,139.3,1.23,35.7,16.7,94,Moderate,synthetic_sample
+2026-12-10,Islamabad,44.1,95.2,0.81,24.4,10.4,64,Moderate,synthetic_sample
+2026-12-10,Peshawar,85.9,156.1,1.46,40.0,18.5,125,Unhealthy for Sensitive Groups,synthetic_sample
+2026-12-10,Quetta,40.9,87.2,0.8,22.2,9.8,59,Moderate,synthetic_sample
+2026-12-11,Lahore,108.7,196.7,1.86,49.7,22.8,158,Unhealthy,synthetic_sample
+2026-12-11,Karachi,66.6,143.4,1.26,36.7,17.2,97,Moderate,synthetic_sample
+2026-12-11,Islamabad,41.3,89.2,0.76,22.8,9.8,60,Moderate,synthetic_sample
+2026-12-11,Peshawar,77.6,141.1,1.32,36.2,16.8,113,Unhealthy for Sensitive Groups,synthetic_sample
+2026-12-11,Quetta,40.3,85.8,0.79,21.9,9.6,58,Moderate,synthetic_sample
+2026-12-12,Lahore,113.4,205.2,1.94,51.9,23.8,164,Unhealthy,synthetic_sample
+2026-12-12,Karachi,64.9,139.8,1.23,35.8,16.8,94,Moderate,synthetic_sample
+2026-12-12,Islamabad,37.5,80.9,0.69,20.7,8.9,54,Moderate,synthetic_sample
+2026-12-12,Peshawar,72.7,132.1,1.24,33.9,15.7,105,Unhealthy for Sensitive Groups,synthetic_sample
+2026-12-12,Quetta,42.4,90.3,0.83,23.0,10.1,61,Moderate,synthetic_sample
+2026-12-13,Lahore,112.3,203.2,1.92,51.3,23.5,163,Unhealthy,synthetic_sample
+2026-12-13,Karachi,60.6,130.7,1.15,33.5,15.7,88,Moderate,synthetic_sample
+2026-12-13,Islamabad,34.2,73.7,0.63,18.9,8.1,50,Good,synthetic_sample
+2026-12-13,Peshawar,73.3,133.2,1.25,34.1,15.8,106,Unhealthy for Sensitive Groups,synthetic_sample
+2026-12-13,Quetta,46.5,99.1,0.91,25.3,11.1,67,Moderate,synthetic_sample
+2026-12-14,Lahore,106.0,191.9,1.82,48.5,22.2,154,Unhealthy,synthetic_sample
+2026-12-14,Karachi,56.1,120.9,1.06,30.9,14.5,81,Moderate,synthetic_sample
+2026-12-14,Islamabad,32.8,70.7,0.6,18.1,7.8,48,Good,synthetic_sample
+2026-12-14,Peshawar,79.2,144.1,1.35,36.9,17.1,115,Unhealthy for Sensitive Groups,synthetic_sample
+2026-12-14,Quetta,51.0,108.7,1.0,27.7,12.2,74,Moderate,synthetic_sample
+2026-12-15,Lahore,98.1,177.5,1.68,44.8,20.6,142,Unhealthy for Sensitive Groups,synthetic_sample
+2026-12-15,Karachi,53.5,115.3,1.01,29.5,13.8,78,Moderate,synthetic_sample
+2026-12-15,Islamabad,33.7,72.7,0.62,18.6,8.0,49,Good,synthetic_sample
+2026-12-15,Peshawar,88.0,159.9,1.5,41.0,19.0,128,Unhealthy for Sensitive Groups,synthetic_sample
+2026-12-15,Quetta,53.9,114.8,1.05,29.3,12.9,78,Moderate,synthetic_sample
+2026-12-16,Lahore,92.7,167.7,1.59,42.4,19.4,134,Unhealthy for Sensitive Groups,synthetic_sample
+2026-12-16,Karachi,54.1,116.6,1.03,29.9,14.0,78,Moderate,synthetic_sample
+2026-12-16,Islamabad,36.3,78.4,0.67,20.1,8.6,53,Moderate,synthetic_sample
+2026-12-16,Peshawar,95.7,174.0,1.63,44.6,20.7,139,Unhealthy for Sensitive Groups,synthetic_sample
+2026-12-16,Quetta,53.9,114.8,1.05,29.3,12.9,78,Moderate,synthetic_sample
+2026-12-17,Lahore,92.9,168.1,1.59,42.5,19.5,135,Unhealthy for Sensitive Groups,synthetic_sample
+2026-12-17,Karachi,57.6,124.1,1.09,31.8,14.9,84,Moderate,synthetic_sample
+2026-12-17,Islamabad,39.2,84.6,0.72,21.7,9.3,57,Moderate,synthetic_sample
+2026-12-17,Peshawar,99.3,180.5,1.69,46.2,21.4,144,Unhealthy for Sensitive Groups,synthetic_sample
+2026-12-17,Quetta,51.0,108.7,1.0,27.7,12.2,74,Moderate,synthetic_sample
+2026-12-18,Lahore,99.3,179.8,1.7,45.4,20.8,144,Unhealthy for Sensitive Groups,synthetic_sample
+2026-12-18,Karachi,62.1,133.8,1.18,34.2,16.1,90,Moderate,synthetic_sample
+2026-12-18,Islamabad,40.9,88.3,0.75,22.6,9.7,59,Moderate,synthetic_sample
+2026-12-18,Peshawar,97.5,177.2,1.66,45.4,21.0,141,Unhealthy for Sensitive Groups,synthetic_sample
+2026-12-18,Quetta,46.6,99.3,0.91,25.3,11.1,68,Moderate,synthetic_sample
+2026-12-19,Lahore,109.5,198.1,1.88,50.0,22.9,159,Unhealthy,synthetic_sample
+2026-12-19,Karachi,65.3,140.7,1.24,36.0,16.9,95,Moderate,synthetic_sample
+2026-12-19,Islamabad,40.5,87.5,0.75,22.4,9.6,59,Moderate,synthetic_sample
+2026-12-19,Peshawar,91.7,166.7,1.56,42.7,19.8,133,Unhealthy for Sensitive Groups,synthetic_sample
+2026-12-19,Quetta,42.6,90.7,0.83,23.1,10.2,62,Moderate,synthetic_sample
+2026-12-20,Lahore,119.0,215.3,2.04,54.4,24.9,173,Unhealthy,synthetic_sample
+2026-12-20,Karachi,65.3,140.8,1.24,36.0,16.9,95,Moderate,synthetic_sample
+2026-12-20,Islamabad,38.3,82.6,0.7,21.1,9.1,56,Moderate,synthetic_sample
+2026-12-20,Peshawar,85.0,154.6,1.45,39.6,18.4,123,Unhealthy for Sensitive Groups,synthetic_sample
+2026-12-20,Quetta,40.6,86.5,0.79,22.1,9.7,59,Moderate,synthetic_sample
+2026-12-21,Lahore,123.8,223.9,2.12,56.6,25.9,180,Unhealthy,synthetic_sample
+2026-12-21,Karachi,61.9,133.4,1.17,34.2,16.0,90,Moderate,synthetic_sample
+2026-12-21,Islamabad,35.2,76.0,0.65,19.5,8.3,51,Moderate,synthetic_sample
+2026-12-21,Peshawar,81.1,147.5,1.38,37.8,17.5,118,Unhealthy for Sensitive Groups,synthetic_sample
+2026-12-21,Quetta,41.4,88.1,0.81,22.5,9.9,60,Moderate,synthetic_sample
+2026-12-22,Lahore,121.7,220.1,2.09,55.6,25.5,176,Unhealthy,synthetic_sample
+2026-12-22,Karachi,56.3,121.3,1.07,31.1,14.6,82,Moderate,synthetic_sample
+2026-12-22,Islamabad,33.0,71.2,0.61,18.2,7.8,48,Good,synthetic_sample
+2026-12-22,Peshawar,82.0,149.0,1.4,38.2,17.7,119,Unhealthy for Sensitive Groups,synthetic_sample
+2026-12-22,Quetta,44.3,94.3,0.87,24.1,10.6,64,Moderate,synthetic_sample
+2026-12-23,Lahore,113.6,205.7,1.95,52.0,23.8,165,Unhealthy,synthetic_sample
+2026-12-23,Karachi,50.8,109.5,0.96,28.0,13.1,74,Moderate,synthetic_sample
+2026-12-23,Islamabad,32.8,70.7,0.6,18.1,7.8,48,Good,synthetic_sample
+2026-12-23,Peshawar,87.3,158.7,1.49,40.7,18.8,127,Unhealthy for Sensitive Groups,synthetic_sample
+2026-12-23,Quetta,47.7,101.6,0.93,25.9,11.4,69,Moderate,synthetic_sample
+2026-12-24,Lahore,103.3,186.9,1.77,47.2,21.6,150,Unhealthy for Sensitive Groups,synthetic_sample
+2026-12-24,Karachi,47.8,103.0,0.91,26.4,12.4,69,Moderate,synthetic_sample
+2026-12-24,Islamabad,34.9,75.3,0.64,19.3,8.3,51,Moderate,synthetic_sample
+2026-12-24,Peshawar,94.6,171.9,1.61,44.1,20.4,137,Unhealthy for Sensitive Groups,synthetic_sample
+2026-12-24,Quetta,49.7,106.0,0.97,27.0,11.9,72,Moderate,synthetic_sample
+2026-12-25,Lahore,95.0,171.9,1.63,43.4,19.9,138,Unhealthy for Sensitive Groups,synthetic_sample
+2026-12-25,Karachi,48.6,104.7,0.92,26.8,12.6,70,Moderate,synthetic_sample
+2026-12-25,Islamabad,38.6,83.2,0.71,21.3,9.1,56,Moderate,synthetic_sample
+2026-12-25,Peshawar,100.1,182.1,1.71,46.7,21.6,145,Unhealthy for Sensitive Groups,synthetic_sample
+2026-12-25,Quetta,49.3,105.1,0.97,26.8,11.8,71,Moderate,synthetic_sample
+2026-12-26,Lahore,92.2,166.9,1.58,42.2,19.3,134,Unhealthy for Sensitive Groups,synthetic_sample
+2026-12-26,Karachi,52.7,113.5,1.0,29.1,13.6,76,Moderate,synthetic_sample
+2026-12-26,Islamabad,42.3,91.3,0.78,23.4,10.0,61,Moderate,synthetic_sample
+2026-12-26,Peshawar,101.1,183.8,1.72,47.1,21.8,147,Unhealthy for Sensitive Groups,synthetic_sample
+2026-12-26,Quetta,46.5,99.1,0.91,25.3,11.1,67,Moderate,synthetic_sample
+2026-12-27,Lahore,95.7,173.1,1.64,43.7,20.0,139,Unhealthy for Sensitive Groups,synthetic_sample
+2026-12-27,Karachi,58.3,125.5,1.1,32.1,15.1,85,Moderate,synthetic_sample
+2026-12-27,Islamabad,44.5,96.0,0.82,24.6,10.5,65,Moderate,synthetic_sample
+2026-12-27,Peshawar,96.5,175.4,1.64,44.9,20.8,140,Unhealthy for Sensitive Groups,synthetic_sample
+2026-12-27,Quetta,42.6,90.8,0.83,23.2,10.2,62,Moderate,synthetic_sample
+2026-12-28,Lahore,103.1,186.6,1.77,47.1,21.6,149,Unhealthy for Sensitive Groups,synthetic_sample
+2026-12-28,Karachi,62.8,135.4,1.19,34.7,16.3,91,Moderate,synthetic_sample
+2026-12-28,Islamabad,44.2,95.5,0.82,24.5,10.5,64,Moderate,synthetic_sample
+2026-12-28,Peshawar,88.0,160.0,1.5,41.0,19.0,128,Unhealthy for Sensitive Groups,synthetic_sample
+2026-12-28,Quetta,39.5,84.1,0.77,21.5,9.4,57,Moderate,synthetic_sample
+2026-12-29,Lahore,110.4,199.9,1.89,50.5,23.1,160,Unhealthy,synthetic_sample
+2026-12-29,Karachi,64.5,139.0,1.22,35.6,16.7,94,Moderate,synthetic_sample
+2026-12-29,Islamabad,41.8,90.1,0.77,23.1,9.9,61,Moderate,synthetic_sample
+2026-12-29,Peshawar,79.2,144.0,1.35,36.9,17.1,115,Unhealthy for Sensitive Groups,synthetic_sample
+2026-12-29,Quetta,38.7,82.5,0.76,21.0,9.3,56,Moderate,synthetic_sample
+2026-12-30,Lahore,113.8,205.9,1.95,52.0,23.8,165,Unhealthy,synthetic_sample
+2026-12-30,Karachi,62.8,135.3,1.19,34.6,16.2,91,Moderate,synthetic_sample
+2026-12-30,Islamabad,38.2,82.5,0.7,21.1,9.1,55,Moderate,synthetic_sample
+2026-12-30,Peshawar,73.6,133.9,1.26,34.3,15.9,107,Unhealthy for Sensitive Groups,synthetic_sample
+2026-12-30,Quetta,40.9,87.2,0.8,22.2,9.8,59,Moderate,synthetic_sample
+2026-12-31,Lahore,111.2,201.2,1.91,50.8,23.3,161,Unhealthy,synthetic_sample
+2026-12-31,Karachi,58.8,126.7,1.12,32.4,15.2,85,Moderate,synthetic_sample
+2026-12-31,Islamabad,35.2,76.0,0.65,19.5,8.3,51,Moderate,synthetic_sample
+2026-12-31,Peshawar,73.6,133.8,1.25,34.3,15.9,107,Unhealthy for Sensitive Groups,synthetic_sample
+2026-12-31,Quetta,45.3,96.4,0.89,24.6,10.8,66,Moderate,synthetic_sample
