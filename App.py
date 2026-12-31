@@ -20,41 +20,7 @@ st.write("Interactive analysis of air pollution and environmental data.")
 # LOAD DATA
 # --------------------------------
 @st.cache_data
-def load_data(file):
-    df = pd.read_csv(file)
-
-    # Clean column names
-    df.columns = df.columns.str.strip()
-
-    # Convert numerical columns
-    for col in df.columns:
-        if col not in ["Date", "Time", "DateTime"]:
-            df[col] = pd.to_numeric(df[col], errors="coerce")
-
-    # Replace missing-value marker
-    df.replace(-200, np.nan, inplace=True)
-
-    # Create datetime column
-    if "DateTime" not in df.columns:
-        if "Date" in df.columns and "Time" in df.columns:
-            df["DateTime"] = pd.to_datetime(
-                df["Date"].astype(str) + " " +
-                df["Time"].astype(str),
-                dayfirst=True,
-                errors="coerce"
-            )
-
-    return df
-
-
-uploaded_file = st.file_uploader(
-    "Upload Air Quality CSV Dataset",
-    type=["csv"]
-)
-
-if uploaded_file is not None:
-
-    df = load_data(uploaded_file)
+df= pd.readcsv,airqualityfilter.csv
 
     # --------------------------------
     # SIDEBAR FILTERS
