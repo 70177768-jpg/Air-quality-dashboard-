@@ -23,7 +23,7 @@ df= pd.read_csv("Air quality.csv")# --------------------------------
     # SIDEBAR FILTERS
     # --------------------------------  
 st.sidebar.header("Dashboard Filters")
-    filtered_df = df.copy()
+filtered_df = df.copy()
 
     if "DateTime" in df.columns:
         dates = df["DateTime"].dropna()
